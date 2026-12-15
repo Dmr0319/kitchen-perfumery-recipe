@@ -1,6 +1,7 @@
 """Print a beginner inspired-by perfume recipe (public notes only).
 
 Original blend, every ingredient weighed in grams; not the branded formula.
+Beginner-safe: fragrance oils only, no raw aromachemicals to weigh out.
 """
 
 RECIPE = """Sweet Iris Kitchen Perfume (inspired-by, original blend) - makes 30.0 g
